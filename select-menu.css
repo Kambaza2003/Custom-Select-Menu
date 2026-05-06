@@ -59,6 +59,10 @@ body{
     top: 12px;
     left: 25px;
 }
+.options a{
+    text-decoration: none;
+    color: #000;
+}
 .options:hover{
     background: rgba(0, 0, 0, 0.1);
 }
